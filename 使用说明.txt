@@ -1,0 +1,27 @@
+Kimi 桌面伙伴 1.0.0 便携版
+======================
+
+一、启动
+1. 双击 KimiDesktopPet-1.0.0-portable.exe 即可运行，不需要安装 Node.js 或 Electron。
+2. 它是单文件便携版，首次启动会先解压到系统临时目录，等几秒就会出现桌宠。
+3. 如果 Windows SmartScreen 提示“未知发布者”，点“更多信息 -> 仍要运行”即可（未做数字签名）。
+
+二、操作
+- 拖动桌宠可以移动；轻戳、长按、拖动有不同反应。
+- 在桌宠身体上点右键，会直接打开设置页；面板顶部可以切到“监控”。
+- 可调整大小、暂停动画、关闭自动轮换、关闭“时不时说句话”、预览四个场景。
+- 每隔约 1.5–3 分钟会随机说一句短话；拖动或打开面板时会自动让开。
+
+三、与 AstrBot 联动（可选）
+1. 单文件 exe 本身可以独立运行。要让桌宠显示 AstrBot 状态和监控数据，需要在“那台电脑的 AstrBot”中安装同目录的 astrbot_plugin_pet_bridge.zip。
+2. 打开 AstrBot WebUI -> 插件 -> 从文件安装/上传插件，选择 astrbot_plugin_pet_bridge.zip，安装后启用即可。
+3. 安装后：
+   - AstrBot 开始处理消息时，桌宠会弹钢琴并冒一句专属台词；完成后收尾，失败或取消时退场。
+   - 监控页会显示 AstrBot 最近会话的上下文长度、轮次/步数、Token 速度；AstrBot 未记录压缩次数时显示“—”。
+   - Kimi Code 额度不可用时，“剩余额度”会回退到 AstrBot 当前供应商的账户余额（支持 DeepSeek 与 Kimi）。
+4. 插件只读取并写入本机脱敏状态与统计指标，不写聊天正文，也不会把 API Key 写入状态文件。
+5. 如果没有安装 AstrBot 或插件，桌宠仍可正常独立使用，只是监控页会提示未发现会话。
+
+四、数据位置
+- 桌宠设置：%APPDATA%\kimi-desktop-pet
+- AstrBot 桥接状态：%USERPROFILE%\.astrbot\data\plugin_data\astrbot_plugin_pet_bridge\state.json
