@@ -14,8 +14,9 @@ Windows 桌面宠物（Electron 便携版），在原项目基础上接入了 As
 **本仓库相对上游的改动**（仅此而已）：
 
 1. 新增 AstrBot 插件 `astrbot_plugin_pet_bridge`（见 `astrbot_plugin_pet_bridge.zip`）：把 AstrBot 的工作状态（working / idle / failed / cancelled）与脱敏监控指标同步给桌宠。只读取状态与统计，不读取聊天正文，也不写入 API Key。
-2. 桌宠监控面板新增「AstrBot」数据来源：上下文长度、轮次 / 步数、Token 速度；Kimi Code 额度不可用时，剩余额度回退显示 AstrBot 当前供应商账户余额。
+2. 桌宠监控面板新增「AstrBot」数据来源：上下文长度、轮次 / 步数、Token 速度；Kimi 额度不可用时，剩余额度回退显示 AstrBot 当前供应商账户余额。
 3. 用 electron-builder 把独立桌面版打包为 Windows 便携版 exe。
+4. 对桌宠控制面板进入从实体摁键替换为右键桌宠本体。
 
 除上述改动外，动画、美术素材、界面与结构均来自原项目。
 
